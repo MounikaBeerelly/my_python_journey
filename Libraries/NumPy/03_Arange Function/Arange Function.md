@@ -5,7 +5,7 @@
 1. The `np.arange()` function in NumPy generates evenly spaced values within a specified interval, creating a 1D array.
 
 ### Basic Syntax:
-    `numpy.arange([start, ] stop,[step, ], stype=none)`
+    `numpy.arange([start, ] stop,[step, ], dtype=none)`
 
 - **start**: (Optional) Starting a value of the sequence. Default is 0
 - **stop**: (required) End value of the sequence (exclusive)
